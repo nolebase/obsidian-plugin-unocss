@@ -33,7 +33,7 @@
     "up": "taze -w -r -I -f && pnpm prune && pnpm dedupe"
   },
   "devDependencies": {
-    "@antfu/eslint-config": "^6.7.3",
+    "@antfu/eslint-config": "^10.0.0",
     "@codemirror/view": "^6.44.2",
     "@types/node": "^24.19.4",
     "@unocss/core": "^66.13.0",
